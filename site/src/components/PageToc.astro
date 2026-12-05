@@ -1,0 +1,24 @@
+---
+import MobileTableOfContents from '@astrojs/starlight/components/MobileTableOfContents.astro';
+import TableOfContents from '@astrojs/starlight/components/TableOfContents.astro';
+
+const { toc } = Astro.locals.starlightRoute;
+---
+
+{
+  toc && (
+    <>
+      <div class="toc-mobile">
+        <MobileTableOfContents />
+      </div>
+      <details class="toc-dock" data-toc-dock>
+        <summary>
+          <span class="toc-dock-label">На этой странице</span>
+        </summary>
+        <div class="toc-dock-panel">
+          <TableOfContents />
+        </div>
+      </details>
+    </>
+  )
+}

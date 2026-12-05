@@ -36,6 +36,7 @@ export default defineConfig({
       components: {
         Footer: './site/src/components/Footer.astro',
         PageTitle: './site/src/components/PageTitle.astro',
+        PageSidebar: './site/src/components/PageToc.astro',
         ThemeSelect: './site/src/components/ThemeToggle.astro'
       },
       head: [
