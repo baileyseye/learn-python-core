@@ -41,7 +41,7 @@ export default defineConfig({
       },
       head: [
         { tag: 'meta', attrs: { property: 'og:locale', content: 'ru_RU' } },
-        { tag: 'meta', attrs: { name: 'theme-color', content: '#2f6fed' } }
+        { tag: 'meta', attrs: { name: 'theme-color', content: '#3776ab' } }
       ]
     })
   ]
