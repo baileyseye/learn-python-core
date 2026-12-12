@@ -1,5 +1,14 @@
 # Learn Python Core
 
+**[Русский](README.md)** · [English](README.en.md)
+
+<p align="left">
+  <a href="https://github.com/baileyseye/learn-python-core/actions/workflows/deploy-course.yml"><img src="https://github.com/baileyseye/learn-python-core/actions/workflows/deploy-course.yml/badge.svg" alt="CI"></a>
+  <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT">
+  <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white" alt="Python 3.11+">
+  <img src="https://img.shields.io/badge/demo-GitHub%20Pages-2ea44f?logo=github" alt="Demo">
+</p>
+
 Курс по Python с нуля до первого веб-API: **9 модулей, 62 урока, 62 запускаемых файлов**. Внутри — реальные исходники из этого же репозитория, интерактивная практика с запуском Python в браузере, прогресс и самопроверка.
 
 Сайт: **https://baileyseye.github.io/learn-python-core/**
