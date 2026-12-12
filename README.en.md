@@ -13,9 +13,9 @@ A Python course from zero to your first web API: **9 modules, 62 lessons, 62 run
 
 Website: **https://baileyseye.github.io/learn-python-core/**
 
-| [![Home page](screenshots/home.jpg)](screenshots/home-full.jpg) **Home** — the route, progress and nine module cards | [![Lesson page](screenshots/lesson.jpg)](screenshots/lesson.jpg) **Lesson** — goal, ideas, real code, program output, practice and quiz |
+| [![Home page](screenshots/home.jpg)](screenshots/home-full.jpg) **Home**: the route, progress and nine module cards | [![Lesson page](screenshots/lesson.jpg)](screenshots/lesson.jpg) **Lesson**: goal, ideas, real code, program output, practice and quiz |
 | --- | --- |
-| [![Practice](screenshots/practice.jpg)](screenshots/practice.jpg) **Editor** — Python highlighting, hints, draft saving | [![Check result](screenshots/practice-result.jpg)](screenshots/practice-result.jpg) **Check** — a real run via Pyodide and tests for every condition |
+| [![Practice](screenshots/practice.jpg)](screenshots/practice.jpg) **Editor**: Python highlighting, hints, draft saving | [![Check result](screenshots/practice-result.jpg)](screenshots/practice-result.jpg) **Check**: a real run via Pyodide and tests for every condition |
 
 ## What’s inside
 
@@ -45,7 +45,7 @@ Website: **https://baileyseye.github.io/learn-python-core/**
 
 ### Python only
 
-You need Python 3.11+ (tested on 3.12+). Most examples use only the standard library; modules 7–8 need `pytest`, `fastapi` and `pydantic` — install them with `pip`.
+You need Python 3.11+ (tested on 3.12+). Most examples use only the standard library; modules 7–8 need `pytest`, `fastapi` and `pydantic`: install them with `pip`.
 
 ```bash
 py src/python/basics/01_hello.py
@@ -93,8 +93,8 @@ npm run preview
 
 The repository has shared Run Configurations in `.run/`:
 
-- **Frontend: dev** — `npm run dev`;
-- **Frontend: build** — `npm run build`.
+- **Frontend: dev** runs `npm run dev`;
+- **Frontend: build** runs `npm run build`.
 
 IDEA opens Python files as text; to run them you need the Python plugin or a terminal.
 
